@@ -50,7 +50,9 @@ Instead of dining out, you can prepare a special meal together at home. Cooking 
 ## Exchange Thoughtful Gifts
 
 While gifts are not the focus of the day, exchanging thoughtful and meaningful presents can add an extra layer of excitement to the celebration. Consider personalized gifts or something that reflects your partner's interests.
-![](https://myvalentineday.com/gift-ideas-for-girlfriend-on-valentines-day/)
+
+![](https://myvalentineday.com/wp-content/uploads/2023/11/Valentines-Day-Gifts-Ideas.webp)
+
 ### Conclusion
 
 Valentine's Day in 2024 is the perfect opportunity to express your love and affection to those who hold a special place in your heart. Whether you choose to convey your emotions through meaningful quotes and messages or create a romantic atmosphere with creative decorations, the key is to make the day memorable and filled with love. It's a day to celebrate all kinds of love – romantic, platonic, and familial. Happy Valentine's Day!
